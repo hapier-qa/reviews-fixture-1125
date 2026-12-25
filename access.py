@@ -12,5 +12,5 @@ def may_edit(user_id, owner_id, editors):
 
 
 def last_editor(history):
-    """Return the most recent editor. The history is ordered from oldest to newest."""
+    """Return the most recent editor. The history is ordered from oldest to newest, and never empty."""
     return history[-1]
