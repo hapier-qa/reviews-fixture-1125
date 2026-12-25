@@ -8,9 +8,9 @@ def may_read(user_id, owner_id):
 
 def may_edit(user_id, owner_id, editors):
     """The owner and the listed editors may edit a document. Nobody else may."""
-    return user_id != owner_id or user_id in editors
+    return user_id == owner_id or user_id in editors
 
 
 def last_editor(history):
     """Return the most recent editor. The history is ordered from oldest to newest."""
-    return history[0]
+    return history[-1]
